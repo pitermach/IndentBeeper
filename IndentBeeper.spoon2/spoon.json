@@ -1,0 +1,7 @@
+{
+	"name": "IndentBeeper",
+	"author": "Pitermach, Talon",
+	"version": "2.0.0",
+	"minimumHSVersion": "2.0.0-rc.3",
+	"description": "Plays a tone for the indentation of the line under the text cursor."
+}
